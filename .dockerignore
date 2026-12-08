@@ -1,0 +1,14 @@
+target/
+.git/
+.github/
+.settings/
+.project
+.classpath
+.env
+.env.*
+banco/
+*.db
+*.db-shm
+*.db-wal
+*.log
+
